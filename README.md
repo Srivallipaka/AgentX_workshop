@@ -36,6 +36,7 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) — your AI agent is live! 🎉
 
 ---
+npm run dev
 
 ## 🎨 Customize Your Agent
 
